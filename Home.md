@@ -4,6 +4,9 @@ Welcome to the libAIRegistry wiki!
 The `libAISignal` is a C++ 11 library designed to share *signals* across process, locally or over the network.
 Signal sharing means that a **sending** process can notify **listening** process something.
 
+## D-Bus
+`libAISignal` **is not** desgined to be a replacement for D-Bus. This AISignal is currently developed to be a lightweight IPC system for [OCADrone](ocadrone.com). Used with the [`libAIRegistry`](https://github.com/OCADrone/libAIRegistry/wiki), it can also be used to call methods and store result, in a similar way than D-Bus. But this ins't its primary goal.
+ 
 ### Signal
 A signal is composed by a data (currently stored as `std::string`), a channel (see bellow) and optionally an emitter name.
 *Tip: to store other fundamental types than string in a signal, cast types using std casts or by using `KUtils` from [libKNM-based](http://github.com/jpclipffel/libKNM) cast methods.*
